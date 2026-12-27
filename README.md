@@ -8,6 +8,8 @@ DockRelay is a lightweight menu bar app that helps the Dock recover after switch
 
 ## The Dock bug on macOS 27.2.x
 
+**macOS 27.3** fixes the issue where Dock icons stay magnified after switching Spaces. [Related discussion](https://www.reddit.com/r/MacOS/comments/1ximiva/comment/19u5n5962vj7m/)
+
 With Dock magnification enabled, click an app in the Dock whose window is in another Space. Move the pointer away from the Dock while the desktop is switching. On macOS 27.2, the icon can stay enlarged even after the pointer leaves. If the pointer stays inside the Dock and moves to another icon, the previous icon can remain highlighted or enlarged for a moment.
 
 A related report describes the Dock staying visible over a full-screen app after switching Spaces, even with the pointer well away from it. [Original report](https://www.v2ex.com/t/1254190).
